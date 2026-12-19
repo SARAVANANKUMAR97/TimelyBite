@@ -1,0 +1,9 @@
+fastapi>=0.110
+uvicorn[standard]>=0.29
+sqlalchemy>=2.0
+pyjwt>=2.8
+# Only needed if you point DATABASE_URL at PostgreSQL:
+# psycopg2-binary>=2.9
+# Only for tests:
+pytest>=8
+httpx>=0.27
